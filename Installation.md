@@ -6,4 +6,6 @@ https://github.com/farhansadik/EchoMinal.git
 cd EchoMinal
 ./install
 ```
-> to run ~ echominal
+## to run echominal 
+type: 
+> engine
