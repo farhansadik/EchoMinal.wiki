@@ -6,7 +6,7 @@ git clone https://github.com/farhansadik/EchoMinal.git
 cd EchoMinal
 ./install
 ```
-please restart termux app before run engine
+please** restart termux app** before run engine
 > to run echominal type: 
 ```
 engine
