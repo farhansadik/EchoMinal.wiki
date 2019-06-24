@@ -24,8 +24,3 @@
 3. Enter `ls` or `ls <file_name>` to verify the file.
 4. To delete the **archived* file, type `rm <file_name>`
 
-## Develpoment
-**Created By,** 
-_Farhan Sadik_ <br>
-**Development By** 
-_Square Development Group_
