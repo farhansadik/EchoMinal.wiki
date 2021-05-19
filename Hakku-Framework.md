@@ -68,3 +68,17 @@ When you do not have any modules loaded write “check module (module’s name)�
 Add module to database.
 
 usage: When module is loaded run command “**redb**”
+
+## Dependencies
+Hakku framework itself doesn't need nothing more than python 3.5, but it's network scanner requires tcpdump. Hakku includes all python dependencies so you don't have to install them. All module dependencies are listed below. ethtool, aircrack-ng, ettercap-text-only, dsniff, xterm, driftnet, tcpdump, libnetfilter-queue-dev, python3.5-dev, hcitool, sslstrip, l2ping
+
+## Web pages
+ * Github: https://github.com/4shadoww/hakkuframework/
+
+## Contact
+If you do have any questions etc. about Hakku Framework, then i don't mind if you send me email.
+
+ * email: 4shadoww0@gmail.com
+ * bug reports to github or here: 4shadoww0@gmail.com
+
+Hakku Framework is under MIT license
