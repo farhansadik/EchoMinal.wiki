@@ -1,23 +1,27 @@
 ## Beginnergs Method
 > just copy and paste those commands, one by one
+```bash
+$ pkg install git 
+$ git clone https://github.com/farhansadik/echominal.git ~/.config/echominal
+$ bash ~/.config/echominal/tools/install
 ```
-pkg install git 
-git clone https://github.com/farhansadik/EchoMinal.git
-cd EchoMinal
-./install
-```
-please **restart termux app** before run engine
-> to run echominal type: 
-```
-engine
+To **run** echominal type: 
+```bash
+$ echominal
 ```
 
-## Advance Method
-
+## Manual (git clone) Method
 1. Update packages to latest version
-	- Install git using `pkg install git` command.
-2. Download the repository files (project) from the download section or clone this project by typing in the bash the following command: `git clone https://github.com/farhansadik/EchoMinal.git`
-3. Then Redirect to `EchoMinal` folder using `cd EchoMinal`.
+    - Update sources `pkg update && pkg upgrade`
+    - Install git using `pkg install git` command.
+2. Clone repository files in `$HOME/.config/echominal` by typing the following command: 
+```bash 
+$ git clone https://github.com/farhansadik/echominal.git
+```
+3. Install echominal 
+```bash 
+$ bash ~/.config/echominal/tools/install
+```
 4. Enter `ls` command, for check all of files directory. The output looks like ~
   ```
   farhansadik@linux ~ > ls
