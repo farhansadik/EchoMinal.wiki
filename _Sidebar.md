@@ -1,2 +1,0 @@
-### this is custom sidebar 
-this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar this is custom sidebar 
