@@ -41,7 +41,27 @@ Node.js is an open-source, cross-platform, back-end JavaScript runtime environme
   [12]  Media Player
   [0]   Back
 ```
+**Wifi enable/disable** <br>
+Enable or disable wifi functionality using termux application. 
 
+**Wifi Scan Information** <br>
+View scan wifi information 
+
+**Wifi Connection Information** <br>
+View connected wifi information 
+
+**Get Battery Status** <br>
+**Sensor Information** <br>
+**Caller Information** <br>
+**List call log history** <br>
+**Contact List** <br>
+**Call** <br>
+**Send SMS** <br>
+**List SMS messages** <br>
+
+**Media Player** <br>
+play song using termux application
+> Directory : /sdcard/MP3
 
 **[Download MP3 from Youtube](https://youtube-dl.org/)** <br>
 Download mp3 converted files from youtube. 
