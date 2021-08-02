@@ -52,12 +52,25 @@ View connected wifi information
 
 **Get Battery Status** <br>
 **Sensor Information** <br>
+
+
 **Caller Information** <br>
+get some basic phone information
+
 **List call log history** <br>
+View call log history. 
+
 **Contact List** <br>
+View contact list
+
 **Call** <br>
+Call using termux commad line application. 
+
 **Send SMS** <br>
+Send sms using termux command line 
+
 **List SMS messages** <br>
+View phone sms here!!! 
 
 **Media Player** <br>
 play song using termux application
