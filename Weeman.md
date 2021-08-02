@@ -1,7 +1,8 @@
-#Weeman
+### Creating a phishing page with weeman
 
-Before use the `weeman` script, please install it from engine(echominal)
+Before use the `weeman` script, please install it from echominal()
 
-### Creating a phishing page with `weeman`
+> we will update it very soon....
 
-source ~ [polka](https://steemit.com/utopian-io/@ihamquentin/tutorial-2-creating-a-phishing-page-using-weeman-on-termux)
+Source: <br>
+[https://steemit.com/utopian-io/@ihamquentin/tutorial-2-creating-a-phishing-page-using-weeman-on-termux](https://steemit.com/utopian-io/@ihamquentin/tutorial-2-creating-a-phishing-page-using-weeman-on-termux)
