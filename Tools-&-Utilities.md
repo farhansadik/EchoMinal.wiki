@@ -1,6 +1,3 @@
-# Echominal 
-### Tools & Utilities
-
 **Menu**
 ```
   [1]  Htop [Monitoring Tools]
